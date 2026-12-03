@@ -1,0 +1,310 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 3 December 2026 for 0.1.0-candidate from the dated searches and source reading of the internal AI-assisted review (2 December 2026), refs.bib, REVIEW_SUMMARY.md and the paper (Sections 1 and 8). It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "The Eisenstein contour of CMNR Eq. (4.5) assigns the repeated-label sector the continuous signed weight W(x) dx, with W < -0.44 certified on [0.29, 0.68] and negative stretches at arbitrarily large x; the formal total of one is its Abel-smoothed total",
+   "unit": "statement",
+   "paperLocation": "Theorem 3.1; Section 3; Proposition A.1",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "Semantic Scholar citations of CMNR arXiv:2505.06420 (six citing papers: 2510.25430, 2511.09624, 2511.16098, 2601.23197, 2604.00108, 2608.04665; abstracts checked, BTV and de Boer et al. opened), arXiv and web search to 2 December 2026; the Evidence Press corpus",
+     "query": "repeated labels or fixed-ratio multiplicity in the dS3 static-patch spectrum; summation of mu(m) exp(-pi t (n/m)^2) over fixed n/m; negative contributions invisible in smooth observables"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: CMNR arXiv:2505.06420 (Secs 1-5, footnotes 9 and 12), Godet arXiv:2405.09833v2 (Eqs 3.59-3.84), Godet arXiv:2505.03068v2 (Secs 3.2-3.3, 5.2), Benjamin-Collier-Maloney arXiv:2004.14428 (Sec 5, App. A), Keller-Maloney arXiv:1407.6008, Maloney-Witten arXiv:0712.0155, Castro-Maloney arXiv:1209.5757, Goheer-Kleban-Susskind hep-th/0212209, Banks hep-th/0007146, Blommaert-Tietto-Verlinde arXiv:2606.26241, de Boer-Liska-Salehi Vaziri arXiv:2511.09624",
+     "query": "Eisenstein contour CMNR (4.5); Mobius q-expansion and cusp coefficients (Godet 3.69-3.75); totient kernel and heat series (BCM 5.2, A.7); residual constant (Godet2 3.27); A(k)/k (Godet2 5.24); Maloney-Witten Eqs 3.7, 3.13, 3.45-3.46"
+    }
+   ],
+   "closestPriorWork": "Benjamin-Collier-Maloney 2020 Eqs (5.2), (A.7): the totient kernel, its heat series and the completed density g = W - 12 <= 0; CMNR footnote 12 (formal total of one)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the kernel and the completed nonpositive density are credited to BCM; the isolated-contour density W, its sign change and the reading of the repeated-label sector are new within the searches"
+  },
+  {
+   "claim": "At the physical coupling the Qtilde half of the repeated-label sector is an absolutely convergent superposition over real periods with W the unique weight in class M; smooth nonnegative real-energy windows see net negative weight",
+   "unit": "statement",
+   "paperLocation": "Theorem 4.1; Corollary 4.2; Remark 4.3 (heuristic)",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "Semantic Scholar citations of CMNR arXiv:2505.06420 (six citing papers: 2510.25430, 2511.09624, 2511.16098, 2601.23197, 2604.00108, 2608.04665; abstracts checked, BTV and de Boer et al. opened), arXiv and web search to 2 December 2026; the Evidence Press corpus",
+     "query": "repeated labels or fixed-ratio multiplicity in the dS3 static-patch spectrum; summation of mu(m) exp(-pi t (n/m)^2) over fixed n/m; negative contributions invisible in smooth observables"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: CMNR arXiv:2505.06420 (Secs 1-5, footnotes 9 and 12), Godet arXiv:2405.09833v2 (Eqs 3.59-3.84), Godet arXiv:2505.03068v2 (Secs 3.2-3.3, 5.2), Benjamin-Collier-Maloney arXiv:2004.14428 (Sec 5, App. A), Keller-Maloney arXiv:1407.6008, Maloney-Witten arXiv:0712.0155, Castro-Maloney arXiv:1209.5757, Goheer-Kleban-Susskind hep-th/0212209, Banks hep-th/0007146, Blommaert-Tietto-Verlinde arXiv:2606.26241, de Boer-Liska-Salehi Vaziri arXiv:2511.09624",
+     "query": "Eisenstein contour CMNR (4.5); Mobius q-expansion and cusp coefficients (Godet 3.69-3.75); totient kernel and heat series (BCM 5.2, A.7); residual constant (Godet2 3.27); A(k)/k (Godet2 5.24); Maloney-Witten Eqs 3.7, 3.13, 3.45-3.46"
+    }
+   ],
+   "closestPriorWork": "CMNR Sec. 1 (negative contributions said to cancel in any smooth observable)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "no later work citing CMNR addresses the question; the Q half is treated only by a stated continuation prescription"
+  },
+  {
+   "claim": "The height rule gives -2 at integer levels, poles at non-integer levels with squarefree denominator and zero at the rest; the smeared grid is not a signed measure on any interval; its heat transform has a natural boundary separating its convergence region from real periods",
+   "unit": "statement",
+   "paperLocation": "Eq. (8); Theorem 5.1; Theorem 6.1",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "Semantic Scholar citations of CMNR arXiv:2505.06420 (six citing papers: 2510.25430, 2511.09624, 2511.16098, 2601.23197, 2604.00108, 2608.04665; abstracts checked, BTV and de Boer et al. opened), arXiv and web search to 2 December 2026; the Evidence Press corpus",
+     "query": "repeated labels or fixed-ratio multiplicity in the dS3 static-patch spectrum; summation of mu(m) exp(-pi t (n/m)^2) over fixed n/m; negative contributions invisible in smooth observables"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: CMNR arXiv:2505.06420 (Secs 1-5, footnotes 9 and 12), Godet arXiv:2405.09833v2 (Eqs 3.59-3.84), Godet arXiv:2505.03068v2 (Secs 3.2-3.3, 5.2), Benjamin-Collier-Maloney arXiv:2004.14428 (Sec 5, App. A), Keller-Maloney arXiv:1407.6008, Maloney-Witten arXiv:0712.0155, Castro-Maloney arXiv:1209.5757, Goheer-Kleban-Susskind hep-th/0212209, Banks hep-th/0007146, Blommaert-Tietto-Verlinde arXiv:2606.26241, de Boer-Liska-Salehi Vaziri arXiv:2511.09624",
+     "query": "Eisenstein contour CMNR (4.5); Mobius q-expansion and cusp coefficients (Godet 3.69-3.75); totient kernel and heat series (BCM 5.2, A.7); residual constant (Godet2 3.27); A(k)/k (Godet2 5.24); Maloney-Witten Eqs 3.7, 3.13, 3.45-3.46"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "Codex (gpt-6-astra) targeted searches during the adversarial review, and lead web searches, 2 December 2026",
+     "query": "Maloney-Witten cusp coefficient 24k+11 correction; descendant shift sign in the MW vacuum Poincare series; natural boundary of theta-type series with arithmetic coefficients (Polya-Carlson, Fabry)"
+    }
+   ],
+   "closestPriorWork": "Godet 2025 Eq. (5.24) (the coefficients A(k)/k in a norm calculation); Polya 1916, Carlson 1921, Fabry 1896 (natural boundaries)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the arithmetic coefficients and the natural-boundary theorems are credited; their application to the repeated-label sector is new within the searches"
+  },
+  {
+   "claim": "Reciprocal-time symmetry excludes an exact finite-dimensional trace of the nonconstant amplitude; for finite unitary models the long-time mean violation of reciprocity equals 1 - sum p_E^2; a finite exponential sum cannot match w_1/y",
+   "unit": "statement",
+   "paperLocation": "Theorems 7.1, 7.2; Section 7.3",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "Semantic Scholar citations of CMNR arXiv:2505.06420 (six citing papers: 2510.25430, 2511.09624, 2511.16098, 2601.23197, 2604.00108, 2608.04665; abstracts checked, BTV and de Boer et al. opened), arXiv and web search to 2 December 2026; the Evidence Press corpus",
+     "query": "repeated labels or fixed-ratio multiplicity in the dS3 static-patch spectrum; summation of mu(m) exp(-pi t (n/m)^2) over fixed n/m; negative contributions invisible in smooth observables"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: CMNR arXiv:2505.06420 (Secs 1-5, footnotes 9 and 12), Godet arXiv:2405.09833v2 (Eqs 3.59-3.84), Godet arXiv:2505.03068v2 (Secs 3.2-3.3, 5.2), Benjamin-Collier-Maloney arXiv:2004.14428 (Sec 5, App. A), Keller-Maloney arXiv:1407.6008, Maloney-Witten arXiv:0712.0155, Castro-Maloney arXiv:1209.5757, Goheer-Kleban-Susskind hep-th/0212209, Banks hep-th/0007146, Blommaert-Tietto-Verlinde arXiv:2606.26241, de Boer-Liska-Salehi Vaziri arXiv:2511.09624",
+     "query": "Eisenstein contour CMNR (4.5); Mobius q-expansion and cusp coefficients (Godet 3.69-3.75); totient kernel and heat series (BCM 5.2, A.7); residual constant (Godet2 3.27); A(k)/k (Godet2 5.24); Maloney-Witten Eqs 3.7, 3.13, 3.45-3.46"
+    }
+   ],
+   "closestPriorWork": "Goheer-Kleban-Susskind 2003 (finite-dS obstruction from continuous isometries); Maloney-Witten 2010 and Castro-Maloney 2012 (inverse-power trace test); Wiener 1930 (mean-square identity); Banks 2000 (finite-dimensional expectation)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the mean-square identity is Wiener applied at reciprocal times; the inverse-power test is credited; CMNR do not claim a finite-dimensional space"
+  },
+  {
+   "claim": "Two Maloney-Witten cusp coefficients (y^-1 and y^-2) trace to a sign slip in their descendant shifts; the corrected values (24k-13 and Godet w_2) were already given by Godet 2024",
+   "unit": "statement",
+   "paperLocation": "Remark 7.3",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "Codex (gpt-6-astra) targeted searches during the adversarial review, and lead web searches, 2 December 2026",
+     "query": "Maloney-Witten cusp coefficient 24k+11 correction; descendant shift sign in the MW vacuum Poincare series; natural boundary of theta-type series with arithmetic coefficients (Polya-Carlson, Fabry)"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: CMNR arXiv:2505.06420 (Secs 1-5, footnotes 9 and 12), Godet arXiv:2405.09833v2 (Eqs 3.59-3.84), Godet arXiv:2505.03068v2 (Secs 3.2-3.3, 5.2), Benjamin-Collier-Maloney arXiv:2004.14428 (Sec 5, App. A), Keller-Maloney arXiv:1407.6008, Maloney-Witten arXiv:0712.0155, Castro-Maloney arXiv:1209.5757, Goheer-Kleban-Susskind hep-th/0212209, Banks hep-th/0007146, Blommaert-Tietto-Verlinde arXiv:2606.26241, de Boer-Liska-Salehi Vaziri arXiv:2511.09624",
+     "query": "Eisenstein contour CMNR (4.5); Mobius q-expansion and cusp coefficients (Godet 3.69-3.75); totient kernel and heat series (BCM 5.2, A.7); residual constant (Godet2 3.27); A(k)/k (Godet2 5.24); Maloney-Witten Eqs 3.7, 3.13, 3.45-3.46"
+    }
+   ],
+   "closestPriorWork": "Godet 2024 Eq. (3.70) (the correct coefficients)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the correct values are Godet's; the diagnosis of the printed discrepancy found no earlier explicit statement in the searches (not proof of none)"
+  },
+  {
+   "claim": "Method: Mellin transform of the contour into a classical Dirichlet series (totients and zeta values) giving W explicitly; Laplace-transform uniqueness at physical coupling; Chinese-remainder primes for the non-measure theorem; Polya-Carlson for the natural boundary; interval arithmetic for the uniform sign bound",
+   "unit": "method",
+   "paperLocation": "Sections 3-6; Appendix B",
+   "searches": [
+    {
+     "date": "2026-12-02",
+     "corpus": "the cited works, read: CMNR arXiv:2505.06420 (Secs 1-5, footnotes 9 and 12), Godet arXiv:2405.09833v2 (Eqs 3.59-3.84), Godet arXiv:2505.03068v2 (Secs 3.2-3.3, 5.2), Benjamin-Collier-Maloney arXiv:2004.14428 (Sec 5, App. A), Keller-Maloney arXiv:1407.6008, Maloney-Witten arXiv:0712.0155, Castro-Maloney arXiv:1209.5757, Goheer-Kleban-Susskind hep-th/0212209, Banks hep-th/0007146, Blommaert-Tietto-Verlinde arXiv:2606.26241, de Boer-Liska-Salehi Vaziri arXiv:2511.09624",
+     "query": "Eisenstein contour CMNR (4.5); Mobius q-expansion and cusp coefficients (Godet 3.69-3.75); totient kernel and heat series (BCM 5.2, A.7); residual constant (Godet2 3.27); A(k)/k (Godet2 5.24); Maloney-Witten Eqs 3.7, 3.13, 3.45-3.46"
+    },
+    {
+     "date": "2026-12-02",
+     "corpus": "Codex (gpt-6-astra) targeted searches during the adversarial review, and lead web searches, 2 December 2026",
+     "query": "Maloney-Witten cusp coefficient 24k+11 correction; descendant shift sign in the MW vacuum Poincare series; natural boundary of theta-type series with arithmetic coefficients (Polya-Carlson, Fabry)"
+    }
+   ],
+   "closestPriorWork": "BCM 2020 (Dirichlet-series form of the kernel); Polya 1916, Carlson 1921; standard Mellin and Laplace inversion",
+   "verdict": "known-cited",
+   "verdictNote": "the tools are classical and credited; their combination for this question is new within the searches"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Chakravarty, J., Maloney, A., Namjou, K. and Ross, S. F., JHEP 2025(10) 21",
+   "usedFor": "the proposal, spectrum, Eq. (4.5) contour, footnotes 9 and 12, the open question",
+   "readWhat": "arXiv:2505.06420, Secs 1-5 and footnotes",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP10(2025)021",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Godet, V., arXiv:2405.09833v2 (2024)",
+   "usedFor": "Mobius q-expansion; cusp coefficients Eqs (3.69), (3.70), (3.75)",
+   "readWhat": "complete preprint; pp. 27-31",
+   "evidenceLocator": "https://arxiv.org/abs/2405.09833",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Godet, V., arXiv:2505.03068v2 (2025)",
+   "usedFor": "residual constant Eq. (3.27); A(k)/k from Eq. (5.24)",
+   "readWhat": "complete preprint; Secs 3.2-3.3 and 5.2",
+   "evidenceLocator": "https://arxiv.org/abs/2505.03068",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Benjamin, N., Collier, S. and Maloney, A., JHEP 2020(9) 34",
+   "usedFor": "totient kernel; heat series Eq. (5.2); threshold term and Eq. (A.7)",
+   "readWhat": "arXiv:2004.14428; Sec. 5 and App. A",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP09(2020)034",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Keller, C. A. and Maloney, A., JHEP 2015(2) 80",
+   "usedFor": "inverse-Laplace expansions; MWK prescription",
+   "readWhat": "arXiv:1407.6008; Sec. 4",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP02(2015)080",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Maloney, A. and Witten, E., JHEP 2010(2) 29",
+   "usedFor": "cusp expansion Eqs (3.7), (3.13), (3.45)-(3.46); inverse-power trace test",
+   "readWhat": "arXiv:0712.0155; Sec. 3",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP02(2010)029",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Castro, A. and Maloney, A., JHEP 2012(11) 96",
+   "usedFor": "de Sitter analogue; Eq. (3.8)",
+   "readWhat": "arXiv:1209.5757",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP11(2012)096",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Goheer, N., Kleban, M. and Susskind, L., JHEP 2003(07) 056",
+   "usedFor": "older finite-dS obstruction",
+   "readWhat": "arXiv:hep-th/0212209",
+   "evidenceLocator": "https://doi.org/10.1088/1126-6708/2003/07/056",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Banks, T., arXiv:hep-th/0007146 (2000)",
+   "usedFor": "finite-dimensional expectation",
+   "readWhat": "complete preprint",
+   "evidenceLocator": "https://arxiv.org/abs/hep-th/0007146",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "Blommaert, A., Tietto, D. and Verlinde, H., arXiv:2606.26241 (2026)",
+   "usedFor": "observer construction; checked for the repeated-label question",
+   "readWhat": "citations of CMNR and the relevant sections",
+   "evidenceLocator": "https://arxiv.org/abs/2606.26241",
+   "date": "2026-12-02"
+  },
+  {
+   "citation": "de Boer, J., Liska, D. and Salehi Vaziri, K., JHEP 2026(7) 208",
+   "usedFor": "shell-overlap counts; checked for the repeated-label question",
+   "readWhat": "arXiv:2511.09624; citations of CMNR",
+   "evidenceLocator": "https://doi.org/10.1007/JHEP07(2026)208",
+   "date": "2026-12-02"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "Sign results concern the spin-zero numerator (primary spectrum) before boundary gravitons are restored",
+   "closingQuestion": "What is the sign of the fully dressed spin-zero trace?",
+   "triedOrSearched": "Section 8 explains why dressing mixes spin sectors, including Maass cusp-form contributions",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "a different and harder calculation, stated in Section 8",
+   "whyNotClosedNow": "a different and harder calculation, stated in Section 8"
+  },
+  {
+   "limitation": "The Q half of the repeated-label sector is weighted only by continuation in the coupling",
+   "closingQuestion": "Is there a convergent real-time representation of the Q half?",
+   "triedOrSearched": "Theorem 6.1 shows its Gaussians diverge at every real period; Corollary 4.2 states the prescription",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "stated as a prescription in Corollary 4.2",
+   "whyNotClosedNow": "stated as a prescription in Corollary 4.2"
+  },
+  {
+   "limitation": "The time-resolution estimate (about 20 S_GH) is heuristic",
+   "closingQuestion": "Can a static-patch observer realise such an energy window?",
+   "triedOrSearched": "Remark 4.3 labels it heuristic and lists the obstacles (complex energies, no compactly supported time transform)",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside the mathematics of the paper",
+   "whyNotClosedNow": "outside the mathematics of the paper"
+  },
+  {
+   "limitation": "Other summation rules (Riesz or Cesaro means, regulators coupling distant ratios, nonperturbative completions) are not excluded",
+   "closingQuestion": "Does any natural rule give finite integer weights at every rational level?",
+   "triedOrSearched": "bounded cutoffs treated in Section 5; others listed in Section 8",
+   "estimatedCost": "new research",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "each rule must be specified and tested; listed in Section 8",
+   "whyNotClosedNow": "each rule must be specified and tested; listed in Section 8"
+  },
+  {
+   "limitation": "Nothing fixes the dimension of a static-patch Hilbert space or concerns four dimensions",
+   "closingQuestion": "What is the dimension of the static-patch Hilbert space?",
+   "triedOrSearched": "stated in Sections 1 and 8",
+   "estimatedCost": "outside scope",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "outside scope, stated",
+   "whyNotClosedNow": "outside scope, stated"
+  },
+  {
+   "limitation": "Applying Theorem 7.2 to a concrete finite model",
+   "closingQuestion": "What discrepancy does a specific finite static-patch model give?",
+   "triedOrSearched": "not attempted; the theorem gives the formula",
+   "estimatedCost": "days",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "needs a chosen model, outside this paper",
+   "whyNotClosedNow": "needs a chosen model, outside this paper"
+  },
+  {
+   "limitation": "Original results lived only in the auxiliary regime t > 0",
+   "closingQuestion": "Does the contour weight survive at the physical coupling?",
+   "triedOrSearched": "Theorem 4.1 and Corollary 4.2 added in revision",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Sign of W was certified only at x = 1/2",
+   "closingQuestion": "Is W negative on a whole interval?",
+   "triedOrSearched": "interval-arithmetic certificate on [0.29, 0.68] added in revision",
+   "estimatedCost": "hours",
+   "cheap": true,
+   "decision": "CLOSED",
+   "reasonOpen": "",
+   "whyNotClosedNow": ""
+  }
+ ],
+ "extensionScout": {
+  "by": "the internal review, Codex (gpt-6-astra) and the lead",
+  "date": "2026-12-02",
+  "proposals": [
+   "carry the contour weight to the physical coupling",
+   "test the claim of invisible negativity on smooth energy windows",
+   "certify the sign of W on an interval",
+   "apply the mean-discrepancy formula to a concrete finite model",
+   "the full dressed spin-zero trace"
+  ],
+  "actions": [
+   "done: Theorem 4.1",
+   "done: Corollary 4.2 (Q half by prescription)",
+   "done: Theorem 3.1 interval certificate",
+   "not attempted (listed as open)",
+   "not attempted (listed as open in Section 8)"
+  ]
+ }
+}

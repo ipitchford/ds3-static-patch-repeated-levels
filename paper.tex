@@ -1,0 +1,343 @@
+\input{style}
+\begin{document}
+\begin{center}
+{\Large\bfseries\color{ink}How should the repeated levels of the\\[3pt] de Sitter static-patch spectrum be counted?\par}
+\vspace{6pt}
+{\large Contour weights, height regulators and reciprocal time\\ in three-dimensional de Sitter gravity}\par
+\vspace{8pt}{\small Anonymous\quad$\cdot$\quad Evidence Press\quad$\cdot$\quad 2 December 2026}\par\vspace{2pt}{\small DOI \href{https://doi.org/10.5281/zenodo.24767291}{10.5281/zenodo.24767291}}
+\end{center}
+
+\begin{abstract}
+Chakravarty, Maloney, Namjou and Ross (CMNR) proposed that the torus wavefunction of pure three-dimensional de Sitter gravity is the time trace of a static-patch Hamiltonian, and read off a spectrum with integer degeneracies in which negative contributions are said to be invisible to any smooth observable. In one part of that spectrum infinitely many label pairs $(n,m)$ share each level $x=n/m$, and CMNR left open how these repeated labels should be summed. This paper answers the question for two natural rules. Evaluating the Eisenstein contour from which CMNR derived the spectrum gives no discrete levels in this sector, but a continuous signed weight $W(x)\dd x$, negative on an explicit certified interval around $x=1/2$ and on intervals at arbitrarily large $x$. At the physical coupling one half of this sector is an absolutely convergent superposition over positive real periods, with $W$ as its unique weight among measures on the same level curve; so a smooth nonnegative window in real energy sees net negative weight from that half together with the remaining spin-zero levels of the numerator of the wavefunction, and the other half adds the same sign if it keeps the contour density under continuation in the coupling. Regulating the labels by heights instead gives the coefficient $-2$ at every integer level, a pole at every non-integer level with squarefree denominator and zero at the rest, and after smearing a distribution that is not a signed measure on any interval; this prescription also has a natural boundary that separates its convergence region from real periods. Separately, reciprocal-time symmetry excludes an exact finite-dimensional realisation of the nonconstant amplitude, with an explicit mean-discrepancy formula for finite models. Along the way the paper traces two printed cusp coefficients of Maloney and Witten to a sign slip in their descendant shifts.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+This section states the problem, why it matters, what was already known, what this paper adds, and how the paper is organised.
+
+\paragraph{The problem.}
+A geodesic observer in de Sitter space sees a cosmological horizon. In three spacetime dimensions the horizon is a circle of circumference $2\pi\ell$, where $\ell$ is the de Sitter radius, and its Gibbons--Hawking entropy is $S_{\rm GH}=\pi\ell/(2G)$ in units $\hbar=c_{\rm light}=k_{\rm B}=1$ \cite{gh}. A long-standing proposal reads $\exp S_{\rm GH}$ as the dimension of the Hilbert space of the static patch \cite{banks,gks}. A thermal saddle produces the entropy, but it does not say which states are being counted.
+
+CMNR gave a concrete microscopic proposal in pure three-dimensional gravity \cite{cmnr}. They deform a Lorentzian static-patch saddle to a torus at future infinity, identify the Hartle--Hawking torus wavefunction with the trace $\mathrm{Tr}\,\ee^{-iHT+i\theta J}$ over a static-patch Hilbert space, and expand the wavefunction, following Godet \cite{godet}, as a sum of exponentials in the time period $T$. They list the features of the resulting spin-zero spectrum: real parts of energies bounded below, integer degeneracies, a discrete but dense spectrum, and negative contributions arranged so that they cancel in any smooth observable \cite[Sec.~1]{cmnr}. They also flag a gap: in one term ``there are infinitely many terms in the sum that contribute to a given spectral level'', the sum over these repeated labels diverges, and how to treat it is left as an open mathematical problem \cite[text after Eq.~(4.2) and Sec.~5]{cmnr}.
+
+\paragraph{Why it matters.}
+An integer degeneracy that results from a divergent sum is not yet a degeneracy. Until the repeated labels are summed by a stated rule, neither the integer-degeneracy feature nor the claim that negative contributions are invisible can be checked. The answer depends on the rule, so the rule has to be part of the statement.
+
+\paragraph{What was known.}
+Several ingredients used below are not new. The continuous totient kernel that appears when the contour is evaluated, its heat-transform series and a separate threshold contact term are in Benjamin, Collier and Maloney (BCM) \cite[Eqs.~(5.2), (A.7)]{bcm}; related inverse-Laplace expansions are in Keller and Maloney \cite[Sec.~4]{km}. Godet derived the Möbius $q$-expansion and the cusp coefficients \cite{godet}, and in later work met the same arithmetic coefficients in a norm calculation \cite[Eq.~(5.24)]{godet2}. Maloney and Witten used inverse powers in a cusp expansion against a discrete thermal-trace reading in anti-de Sitter gravity \cite[Sec.~3.3]{mw}, and Castro and Maloney discussed the de Sitter analogue \cite{castro}. Goheer, Kleban and Susskind gave an older obstruction to finite-dimensional de Sitter quantum mechanics from continuous isometries \cite{gks}. The mean-square identity in Section~\ref{sec:trace} is an instance of Wiener's \cite{wiener}. We searched for later work citing CMNR and found none that addresses the repeated-label question.
+
+\paragraph{What is new.}
+\begin{enumerate}
+\item \emph{Contour rule} (Section~\ref{sec:contour}). The Eisenstein contour of CMNR Eq.~(4.5) assigns the label coordinate $x$ the continuous weight $W(x)\dd x$ of Theorem~\ref{thm:W}. The repeated-label sector has no discrete levels. $W$ is negative on the whole interval $[0.29,0.68]$ (certified, $W<-0.44$ there) and, by Proposition~\ref{prop:tail}, on intervals at arbitrarily large $x$. The formal ``total of one'' in CMNR's footnote~12 is the Abel-smoothed total of this weight.
+\item \emph{Physical coupling} (Section~\ref{sec:physical}). At the physical value of the coupling, the $\widetilde Q$ half of the repeated-label sector is an absolutely convergent superposition over every positive real period, and $W$ is the unique weight in a natural class of measures on the same level curve that reproduces it (Theorem~\ref{thm:physical}). In a real-energy coordinate, that half together with the other spin-zero primary levels carries net negative weight in explicit windows; the $Q$ half, whose weight is fixed only by continuation in the coupling, adds weight of the same sign if it keeps the contour density (Corollary~\ref{cor:window}). This answers the ``invisible to any smooth observable'' claim for smooth energy windows, under the contour rule.
+\item \emph{Height rule} (Section~\ref{sec:grid}). Weighting labels by heights and continuing gives the coefficient $-2$ at every integer level, a pole at every non-integer level with squarefree denominator, and zero at the remaining levels. After smearing, the result is a distribution that is not a signed measure on any open interval (Theorem~\ref{thm:local}).
+\item \emph{Continuation} (Section~\ref{sec:boundary}). The height rule has a natural boundary in complex time that separates its convergence sector from real periods, and nothing else in the spin-zero numerator cancels it (Theorem~\ref{thm:boundary}). The contour rule continues across the same line.
+\item \emph{Finite traces} (Section~\ref{sec:trace}). A separate, short argument: reciprocal-time symmetry forbids any exact finite-dimensional trace for a nonconstant modular-invariant amplitude, and for a normalised unitary trace the long-time mean violation of reciprocity equals $1-\sum_E p_E^2$. CMNR do not claim a finite-dimensional space; this section tests the finite-dimensional expectation of \cite{banks}. It also traces two printed coefficients of \cite{mw} to a sign slip (Remark~\ref{rem:mw}).
+\end{enumerate}
+
+\paragraph{What is not claimed.}
+Nothing here determines the dimension of a static-patch Hilbert space, rules out other summation rules or completions, or concerns four-dimensional gravity. The sign results concern the spin-zero part of the numerator of the wavefunction, which is the primary spectrum that CMNR read off, before the boundary-graviton factor is restored (Section~\ref{sec:consequences}).
+
+\paragraph{Roadmap.}
+Section~\ref{sec:setup} fixes notation and states the two summation rules. Sections~\ref{sec:contour} and~\ref{sec:physical} treat the contour rule, first in a convergent auxiliary regime and then at the physical coupling. Sections~\ref{sec:grid} and~\ref{sec:boundary} treat the height rule. Section~\ref{sec:trace} gives the finite-trace test. Section~\ref{sec:consequences} collects the scope of each result. Appendix~\ref{sec:osc} proves that $W$ changes sign at arbitrarily large $x$, and Appendix~\ref{sec:verify} describes the accompanying checks.
+
+\section{Setting, notation and the two summation rules}\label{sec:setup}
+This section introduces the amplitude, the coupling parameters, the repeated-label term and the two rules compared in the rest of the paper.
+
+\paragraph{The amplitude.}
+Let $\tau=u+iy$ in the upper half-plane, with $y=T/(2\pi)>0$, where $T$ is the dimensionless real time period, and $2\pi u$ the rotation angle; put $q=\ee^{2\pi i\tau}$, so $|q|=\ee^{-2\pi y}$. A state of integer spin $J$ contributes $\ee^{2\pi iJu}$. We use the time convention in which a state of energy $E$ contributes $\ee^{-iTE}=\ee^{-2\pi i yE}$; CMNR write $\ee^{iET}$, so their energies are the negatives of ours. CMNR, following Godet, write the wavefunction as \cite[Eq.~(4.1)]{cmnr}
+\begin{equation}\label{eq:Psi}
+ \Psi_{\rm HH}=\frac{\psi[Q]+\psi[\widetilde Q]-\chi[b]}{\sqrt y\,|\eta(\tau)|^2},
+ \qquad c=1-6Q^2=25-6\widetilde Q^2=13-6b^2-6b^{-2},
+\end{equation}
+where $\eta$ is the Dedekind eta function (the factor $|\eta|^{-2}$ accounts for boundary gravitons). The de Sitter central charge is $c=13+3i\ell/(2G)$. Writing $\alpha=\ell/(4G)>0$, this gives $Q^2=-2-i\alpha$, $\widetilde Q^2=2-i\alpha$ and $b^2=i\lambda$ with $\lambda-\lambda^{-1}=-\alpha$; we take the positive root $\lambda=2/(\alpha+\sqrt{\alpha^2+4})$ (the other root exchanges the two terms of each pair in $\chi[b]$). The amplitude $\Psi_{\rm HH}$ is invariant under $\mathrm{PSL}(2,\Z)$ acting on $\tau$ \cite[Sec.~4.1]{cmnr}. CMNR identify it with $\mathrm{Tr}\,\ee^{-iHT+i\theta J}$ for general $\tau$ \cite[footnote~9]{cmnr}.
+
+\paragraph{The spin-zero numerator.}
+The numerator $\psi[Q]+\psi[\widetilde Q]-\chi[b]$ is the ``primary'' spectrum that CMNR read off. Its spin-zero part, divided by $\sqrt y$, consists of three kinds of term \cite[Eqs.~(4.2)--(4.3)]{cmnr}. There is a direct term $|q|^{Q^2/2}$ (and its $\widetilde Q$ analogue). There are the single sums of $\chi[b]$, namely $\sum_m\mu(m)\big(|q|^{b^2/(2m^2)}+|q|^{1/(2b^2m^2)}\big)$, where $\mu$ is the Möbius function ($\mu(m)=0$ if a prime square divides $m$, and $\mu(m)=(-1)^r$ if $m$ is a product of $r$ distinct primes). Finally there is the \emph{repeated-label term}
+\begin{equation}\label{eq:formal}
+ \sum_{m,n\ge1}\mu(m)\,|q|^{n^2/(2m^2Q^2)}=\sum_{m,n\ge1}\mu(m)\exp[-\pi t\,(n/m)^2],\qquad t=y/Q^2,
+\end{equation}
+together with its analogue with $\widetilde Q$ in place of $Q$. The remaining double sums in \eqref{eq:Psi} carry spin $\pm ad\neq0$ (with $a,d\ge1$) and play no role here. In \eqref{eq:formal} the level depends only on the ratio $x=n/m$: for example $(n,m)=(1,2),(2,4),(3,6),\ldots$ all give $x=1/2$, with integer weights $\mu(2),\mu(4),\mu(6),\ldots=-1,0,+1,\ldots$. A level $x$ of \eqref{eq:formal} has energy
+\begin{equation}\label{eq:energy}
+ E_Q(x)=\frac{x^2(\alpha+2i)}{2(4+\alpha^2)},\qquad
+ E_{\widetilde Q}(x)=\frac{x^2(\alpha-2i)}{2(4+\alpha^2)},\qquad
+ \varepsilon(x):=\Rea E_Q(x)=\Rea E_{\widetilde Q}(x)=\frac{\alpha x^2}{2(4+\alpha^2)},
+\end{equation}
+since $\exp(-\pi y x^2/Q^2)=\exp(-2\pi iyE_Q(x))$. The two branches share their real energies and have opposite imaginary parts, with $|\Ima E|/\Rea E=2/\alpha$; for large $\alpha$ these are the small imaginary parts that CMNR mention for $\psi[Q]$ \cite[p.~14]{cmnr}. In the same convention the $\chi[b]$ single sums have real energies $\lambda/(2m^2)$ and $-1/(2\lambda m^2)$, and the direct terms have $\Rea E=-\alpha/2$.
+
+\paragraph{Two rules for the repeated labels.}
+\emph{The contour rule} evaluates the integral from which \eqref{eq:formal} was derived. In CMNR Eq.~(4.5) the reflected part of the Eisenstein integral for $\psi[Q]$, with the real-analytic Eisenstein series $E_{1/2+i\nu}(\tau)$ replaced by its constant term $2y^{1/2+i\nu}$ \cite[Sec.~4.1]{cmnr} and with $s=-2i\nu$, becomes
+\begin{equation}\label{eq:original}
+ C(t)=\frac{1}{2\pi i}\int_{(c_0)} F(s)\,\widehat f_t(s)\dd s,\qquad
+ F(s)=\frac{\zeta(s)}{\zeta(-s)},\qquad
+ \widehat f_t(s)=\tfrac12(\pi t)^{-s/2}\Gamma(s/2),
+\end{equation}
+where $0<c_0<1$ and $(c_0)$ is the upward vertical line $\Rea s=c_0$. For a function $f$ on $(0,\infty)$ we write $\widehat f(s)=\int_0^\infty f(x)x^{s-1}\dd x$ for its Mellin transform; $\widehat f_t$ is the Mellin transform of the Gaussian $f_t(x)=\ee^{-\pi tx^2}$ when $\Rea t>0$. The Dirichlet series of $\zeta(s)$ converges absolutely only for $\Rea s>1$ and that of $1/\zeta(-s)$ only for $\Rea s<-1$, so expanding both and exchanging sum and integral, as in \eqref{eq:formal}, is not justified. \emph{The height rule} instead inserts a factor $m^{-s}$ (or more generally $H(m,n)^{-s}$) into \eqref{eq:formal}, sums where everything converges, and continues to $s=0$.
+
+\paragraph{Probes and measures.}
+For real $t>0$, the auxiliary Gaussian $\ee^{-\pi tx^2}$ is a ``heat probe'' of the label coordinate: a mathematical test of the expansion, not a measurement by an observer. Throughout, a \emph{measure} on an interval means a signed measure of finite total variation on compact subsets; this is what an ordinary, locally finite count of levels with signs must be. A \emph{distribution} is a continuous linear functional on smooth compactly supported test functions.
+
+\section{The contour rule gives a continuous signed weight}\label{sec:contour}
+This section evaluates \eqref{eq:original} against general tests, finds a continuous density in $x$, and checks its sign with two heat probes.
+
+\begin{theorem}[The contour density]\label{thm:W}
+For every smooth compactly supported test $f$ on $(0,\infty)$, and for $f_t(x)=\ee^{-\pi tx^2}$ with $\Rea t>0$, the functional \eqref{eq:original} with $\widehat f$ in place of $\widehat f_t$ equals $\int_0^\infty f(x)W(x)\dd x$, where $\varphi$ is Euler's totient function and
+\begin{equation}\label{eq:W}
+ W(x)=12-\frac{2}{x}\sum_{n\ge1}\frac{\varphi(n)}n\Big[1-\cos\frac{2\pi x}{n}\Big] .
+\end{equation}
+$W$ extends analytically to $x=0$ with $W(0)=12$, is bounded on $[0,\infty)$, and satisfies $W(1/2)<-0.5302$ and $W(x)<-0.44$ for all $x\in[0.29,0.68]$.
+\end{theorem}
+\begin{proof}
+Put $g=W-12$. Each bracket is $O(n^{-2})$ uniformly on compact complex $x$-sets, so the series converges normally there once the removable value at $x=0$ is assigned. For real $x\ge1$ the terms with $n\le x$ sum to $O(x)$ and, by the quadratic bound, so do those with $n>x$. Thus $g(x)=O(1)$ at infinity and $g(x)=O(x)$ at zero. On the strip $1<\Rea s<2$ the cosine integral and the totient Dirichlet series give
+\begin{equation}\label{eq:mellin}
+ \int_0^\infty g(x)x^{-s}\dd x
+ = -2(2\pi)^s\left(\int_0^\infty\frac{1-\cos v}{v^{s+1}}\dd v\right)
+       \frac{\zeta(s)}{\zeta(1+s)}
+ =F(s).
+\end{equation}
+Indeed the integral equals $\pi/[2\Gamma(1+s)\sin(\pi s/2)]$, and the last equality is the functional equation of $\zeta$. Absolute convergence justifies exchanging sum and integral on that strip, and Mellin inversion there pairs $f$ with $g$. Moving the line of \eqref{eq:original} from $c_0$ into the strip crosses a single pole, at $s=1$, where $F$ has residue $1/\zeta(-1)=-12$. With upward contours the old integral equals the new one minus the residue times $\widehat f(1)$, which supplies $12\int_0^\infty f$. The horizontal contributions vanish by rapid decay of $\widehat f$ (or, for the Gaussian, by Stirling decay of $\Gamma(s/2)$, which beats $|(\pi t)^{-s/2}|=O(\ee^{|\arg t||\Ima s|/2})$ when $|\arg t|<\pi/2$). The functional equation bounds $F$ polynomially on the intervening strip away from the pole, using the absolutely convergent series for $1/\zeta(1+s)$.
+
+For the sign, every subtracted term in \eqref{eq:W} is nonnegative, so truncating the sum gives an upper bound. Keeping $n=1,\ldots,5$ at $x=1/2$ gives
+\[
+ W(1/2)\le 12-4\left[2+\tfrac12+\tfrac13+\tfrac12\Big(1-\tfrac{\sqrt2}{2}\Big)
+       +\tfrac45\Big(1-\tfrac{1+\sqrt5}{4}\Big)\right]<-0.5302 .
+\]
+On $[0.29,0.68]$ the same truncation with $n\le400$, evaluated in interval arithmetic on 390 subintervals (using that $\sin^2(\pi x/n)$ is unimodal on each subinterval, so its minimum is at an endpoint), gives $W<-0.441$; this is the certificate in Appendix~\ref{sec:verify}.
+\end{proof}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=.87\linewidth]{contour-density.pdf}
+\caption{The contour density $W(x)$ for $0\le x\le1.55$, computed from the first 44 Taylor terms of \eqref{eq:W}. Shaded regions carry negative weight. The bar marks the interval $[0.29,0.68]$ on which $W<-0.44$ is certified independently of the plot (Theorem~\ref{thm:W}).}\label{fig:W}
+\end{figure}
+
+\paragraph{Two heat probes.}
+Integrating the Taylor series of \eqref{eq:W} against the Gaussian gives a check that needs only two values of $t$. The absolute integrals of the Taylor terms converge for each $t>0$ because of the factorial in the denominator, and
+\begin{equation}\label{eq:heatC}
+ C(t)=\frac6{\sqrt t}+\sum_{j\ge1}
+ \frac{(-4\pi/t)^j\,\Gamma(j)}{(2j)!}\,\frac{\zeta(2j)}{\zeta(2j+1)} .
+\end{equation}
+The series is entire in $1/t$; only the term $6/\sqrt t$ has a branch point. Without that term, \eqref{eq:heatC} is the constant-term series of BCM \cite[Eq.~(5.2)]{bcm} at reduced twist $T_{\rm BCM}=Q^2/4$ and $\tau_2=y$, since then $-16\pi T_{\rm BCM}/\tau_2=-4\pi/t$. Numerical evaluation of the vertical integral \eqref{eq:original} gives $C(1)\approx1.0432009467$ and $C(2)\approx1.1456872698$, in agreement with \eqref{eq:heatC}; these decimals are numerical estimates. Rational bounds on the series certify $0.10224<C(2)-C(1)<0.10273$. If $W(x)\dd x$ were a positive measure, its integral against $\ee^{-\pi tx^2}$ would decrease as $t$ increases. The increase therefore detects negative weight with two broad, smooth probes.
+
+\paragraph{Which constant belongs to which calculation.}
+The constant $12$ in \eqref{eq:W} belongs to the isolated contour \eqref{eq:original}. In the completed scalar Poincaré seed (the full $\mathrm{PSL}(2,\Z)$ sum of a single scalar seed term, as in \cite{bcm,godet2}), a residual automorphic constant can cancel the term $6/\sqrt t$; Godet's residual term for $d=2$ and seed constant $\pi Q^2$ is $-6Q$ before division by $\sqrt y$ \cite[Eq.~(3.27)]{godet2}. That changes the density from $W$ to $g=W-12$. In BCM's Eq.~(A.7) \cite{bcm}, put the twist equal to $Q^2/4$ and the threshold variable equal to $x^2/(4Q^2)$; the squared hyperbolic cosine becomes $\cos^2(\pi x/n)$, the logarithmic differential becomes $2\dd x/x$, and the continuous part becomes exactly $g(x)\dd x$, beside their separate threshold mass $-1$. Since $\cos^2-1\le0$, the completed density $g$ is \emph{nonpositive everywhere}; that sign is a direct reading of BCM's kernel, not a result of this paper. The sign \emph{change} of $W$ is specific to the isolated contour of CMNR Eq.~(4.5). The negative-weight conclusions below hold in both conventions, because $g\le W$.
+
+\paragraph{The formal total of one.}
+CMNR's footnote~12 observes that exchanging the expansions in \eqref{eq:formal} formally gives the value $1$, and rejects the manipulation. The contour weight explains where the $1$ comes from: $C(t)\to1$ as $t\downarrow0$. To see this, subtract $\ee^{-\pi t}$ from \eqref{eq:original}, which replaces $F(s)$ by $F(s)-1$; the pole of $\Gamma(s/2)$ at $0$ is then cancelled. Move the line to $\Rea s=0$. There $|F(iv)|=1$, and standard vertical-strip estimates allow the shift (the classical bound $1/\zeta(1+iv)=O(\log(2+|v|))$ suffices for $|v|\ge2$ \cite{titch}). Apart from the factor $\ee^{-iv\log(\pi t)/2}$, the resulting integrand is integrable by Stirling decay, and the Riemann--Lebesgue lemma gives the limit. So $1$ is the Abel-smoothed total of the signed weight. Replacing the heat transform by its total loses all dependence on $t$, which is the interchange CMNR question; the total does not count states.
+
+\section{Negative weight at the physical coupling}\label{sec:physical}
+This section shows that the contour weight is not an artefact of the auxiliary regime $t>0$: at the physical coupling, half of the repeated-label sector is a convergent superposition over real time, with $W$ as its unique weight.
+
+Recall $t=y/Q^2$ in \eqref{eq:formal}. For the $\widetilde Q$ branch, $1/\widetilde Q^2=(2+i\alpha)/(4+\alpha^2)$ has positive real part, so $\Rea t>0$ for every real period. For the $Q$ branch, $\Rea(1/Q^2)<0$, so the Gaussians grow at every real period; that branch is defined only by continuation, a point made precise in Theorem~\ref{thm:boundary}. Let $\mathcal M$ be the class of signed measures $\nu$ on $(0,\infty)$ that are finite on compact sets and satisfy $\int\ee^{-\delta x^2}\dd|\nu|(x)<\infty$ for every $\delta>0$.
+
+\begin{theorem}[Physical coupling]\label{thm:physical}
+Fix $\alpha>0$ and let $\widetilde t(T)=T/(2\pi\widetilde Q^2)$. Under the contour rule:
+\begin{enumerate}
+\item for every real period $T>0$ the reflected $\widetilde Q$ term is the absolutely convergent superposition
+\[
+ C(\widetilde t(T))=\int_0^\infty W(x)\,\ee^{-iTE_{\widetilde Q}(x)}\dd x ,
+\]
+where $C$ is given by \eqref{eq:original}, equivalently by \eqref{eq:heatC}, and $E_{\widetilde Q}$ by \eqref{eq:energy};
+\item $W(x)\dd x$ is the only measure $\nu\in\mathcal M$ such that $\int\ee^{-iTE_{\widetilde Q}(x)}\dd\nu(x)=C(\widetilde t(T))$ for all $T$ in some nonempty open interval contained in $(0,\infty)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) $|\ee^{-iTE_{\widetilde Q}(x)}|=\ee^{-\pi x^2\Rea\widetilde t}$ with $\Rea\widetilde t=T/(\pi(4+\alpha^2))>0$, and $W$ is bounded, so the integral converges absolutely and defines an analytic function of $t$ on $\Rea t>0$. By Theorem~\ref{thm:W} it equals $C(t)$ there.
+(ii) Let $\nu\in\mathcal M$ satisfy the hypothesis and put $\rho=\nu-W(x)\dd x\in\mathcal M$. Its transform $G(t)=\int\ee^{-\pi tx^2}\dd\rho(x)$ is analytic on $\Rea t>0$ (dominated convergence, using the growth condition) and vanishes on a segment of the ray $\{T/(2\pi\widetilde Q^2):T>0\}$, hence on the half-plane, hence for all real $t>0$. Push $\rho$ forward to $v=x^2$ and multiply by $\ee^{-\pi v}$: the result is a finite signed measure $\sigma$ on $[0,\infty)$ with $\int\ee^{-\pi sv}\dd\sigma(v)=0$ for all $s>0$, and also for $s=0$ by dominated convergence. The functions $\ee^{-\pi sv}$ ($s\ge0$) span an algebra that separates points of $[0,\infty]$ and contains constants, so by Stone--Weierstrass it is dense in the continuous functions on $[0,\infty]$. Hence $\sigma=0$ and $\nu=W(x)\dd x$.
+\end{proof}
+
+Uniqueness matters: once CMNR's labels fix the level curve $x\mapsto E_{\widetilde Q}(x)$, no rearrangement of signs among levels on that curve, by a measure in $\mathcal M$, reproduces the same real-time function while avoiding negative weight. In particular, the integer weights of \eqref{eq:formal} cannot be summed level by level into any measure in $\mathcal M$ that reproduces the contour function.
+
+To state the consequence in energy, use the real energy $\varepsilon=\Rea E$ of \eqref{eq:energy}, which is an increasing function of $x$. Let $c(\alpha)=\sqrt{\lambda(4+\alpha^2)/\alpha}$, so that the $\chi[b]$ levels with real energy $\lambda/(2m^2)$ sit at $\varepsilon(c(\alpha)/m)$.
+
+\begin{corollary}[Negative energy windows]\label{cor:window}
+Fix $\alpha>0$ and use the contour rule. In the real-energy coordinate $\varepsilon>0$, the spin-zero primary spectrum of \eqref{eq:Psi} other than the $Q$-branch repeated-label term consists of the weight $W(x)\dd x$ at $\varepsilon(x)$ from the $\widetilde Q$ branch (unique by Theorem~\ref{thm:physical}) together with atoms of weight $-\mu(m)$ at $\varepsilon(c(\alpha)/m)$ from $-\chi[b]$. Hence:
+\begin{enumerate}
+\item every open subinterval $J$ of $[0.29,0.68]$ that contains none of the points $c(\alpha)/m$ (such $J$ exist for every $\alpha$) has the property that every smooth nonnegative window $f\not\equiv0$ supported in $\varepsilon(J)$ gives $\int f(\varepsilon(x))\,W(x)\dd x<0$;
+\item for $\alpha\ge10$ one may take $J=(0.36,0.48)$, i.e.\ real energies between $0.0648\,\alpha/(4+\alpha^2)$ and $0.1152\,\alpha/(4+\alpha^2)$;
+\item windows with the same property exist at arbitrarily large $\varepsilon$.
+\end{enumerate}
+If the $Q$-branch repeated-label term is assigned the same label density $W$ while its energy curve is continued in the coupling, which is what the contour rule gives wherever its Gaussians converge, its real energies coincide with those of the $\widetilde Q$ branch and the weight in these windows becomes $2W(x)\dd x$, with the same sign. That term has no convergent real-time representation, so this last statement is a prescription for it rather than a consequence of Theorem~\ref{thm:physical}.
+\end{corollary}
+\begin{proof}
+The direct terms have $\Rea E=-\alpha/2<0$, the second family of $\chi[b]$ levels has negative real energy, and the separated constant of each $\chi[b]$ sum sits at $\varepsilon=0$; the remaining double sums have nonzero spin. So no other spin-zero primary term lies in $\varepsilon>0$ apart from the stated atoms. These accumulate only at $x=0$, so $[0.29,0.68]$ contains finitely many, and Theorem~\ref{thm:W} gives (i). For (ii), $c(\alpha)^2=2(4+\alpha^2)/(\alpha^2+\alpha\sqrt{\alpha^2+4})$. Squaring $8+\alpha^2>\alpha\sqrt{\alpha^2+4}$ shows $c(\alpha)>1$, and rationalising gives $c(\alpha)^2-1\le3\alpha^{-2}+4\alpha^{-4}\le0.0304$ for $\alpha\ge10$. So $c/2\in(0.5,0.51)$, $c/3\in(0.333,0.34)$, $c/m<0.26$ for $m\ge4$, and none lies in $(0.36,0.48)$. For (iii), the atoms satisfy $x\le c(\alpha)$, and Proposition~\ref{prop:tail} gives intervals of negative $W$ beyond any point.
+\end{proof}
+
+\begin{remark}[Resolution scale]\label{rem:resolution}
+For large $\alpha$ the window in (ii) has width $0.0504\,\alpha/(4+\alpha^2)\approx0.05/\alpha$ in real energy, while the imaginary parts there have size $x^2/(4+\alpha^2)$, between $0.1296/(4+\alpha^2)$ and $0.2304/(4+\alpha^2)$. Heuristically, the inverse of this width, $2\pi/\Delta\varepsilon\approx20\,S_{\rm GH}$ with $S_{\rm GH}=2\pi\alpha$, sets the time scale on which such a window can be resolved: it grows linearly with the entropy, whereas recurrence-type scales are usually taken to be of order $\ee^{S_{\rm GH}}$. This is not a theorem. The energies are complex, so ordinary time filtering acts on complex energies rather than on $\Rea E$ alone, and a compactly supported energy window has no compactly supported time transform. Whether a static-patch observer can implement such a window is not addressed.
+\end{remark}
+
+\section{The height rule}\label{sec:grid}
+This section sums the repeated labels with height regulators. It first computes the coefficient of a single level and then shows that the smeared result is not a measure.
+
+\subsection{A level and its infinitely many names}
+Let $a/b$ be a reduced positive rational. A height $m^{-s}$ on the denominator gives the level $a/b$ the coefficient
+\begin{equation}\label{eq:fibre}
+ d_b(s)=\sum_{k\ge1}\frac{\mu(bk)}{(bk)^s}
+ =\begin{cases}
+ \displaystyle\frac{\mu(b)\,b^{-s}}{\zeta(s)\prod_{p\mid b}(1-p^{-s})},
+ &b\ \text{squarefree},\\[5pt]
+ 0,&b\ \text{divisible by a prime square}.
+ \end{cases}
+\end{equation}
+For $\Rea s>1$ this follows by factoring the Euler product over the primes not dividing $b$; the formula then continues meromorphically. At $s=0$ it gives $-2$ for $b=1$. For squarefree $b>1$ it has a pole of order $\omega(b)$, the number of prime divisors of $b$, with leading coefficient $-2\mu(b)/\prod_{p\mid b}\log p$. So the levels $1/2$, $1/4$ and $1/6$ receive a simple pole, zero and a double pole. The finite part of a pole depends on the scale: for $b=2$, replacing $m$ by $hm$ subtracts $2\log h/\log2$ from it. Hence under this rule every integer level has the same coefficient $-2$, every non-integer level with squarefree denominator has no finite coefficient, levels whose denominator has a square factor get zero, and no scale-invariant integer degeneracy survives at non-integer levels.
+
+\subsection{What a smooth test sees}
+Extend the equally spaced ratio grid evenly to the real line. On one period it defines
+\begin{equation}
+ T_s=\sum_{m\ge1}\mu(m)m^{-s}\sum_{r=0}^{m-1}\delta_{r/m},
+ \qquad \Rea s>2 ,
+\end{equation}
+whose periodic lift agrees with the positive grid of \eqref{eq:formal} on compact subintervals of $(0,\infty)$. With Fourier coefficients $\widehat T(k)=\langle T,\ee^{-2\pi ikx}\rangle$ on the unit circle, and since a sum of $m$-th roots of unity vanishes unless $m\mid k$, when it equals $m$,
+\begin{align}
+ \widehat T_s(0)&=1/\zeta(s-1),&
+ \widehat T_s(k)&=\prod_{p\mid k}(1-p^{1-s})\quad(k\ne0).\label{eq:fourier}
+\end{align}
+On compact $s$-sets the nonzero coefficients grow at most polynomially in $|k|$, uniformly, by the divisor-sum bound. This gives a distribution-valued meromorphic continuation that is regular near $s=0$, with $\widehat T_0(0)=-12$ and $\widehat T_0(k)=A(|k|)$, where
+\[
+ A(k)=\prod_{p\mid k}(1-p)
+\]
+is the arithmetic function catalogued as OEIS A023900 \cite{oeis}; $A(1),\ldots,A(6)=1,-1,-2,-1,-4,2$. So smearing gives a well-defined answer where assigning a weight to each level first meets a pole. The next theorem shows that the answer is not a measure.
+
+\begin{theorem}[Local failure of a signed count]\label{thm:local}
+On every nonempty open interval in $x>0$, the continued grid $T_0$ is not a signed or complex measure. Adding a measure cannot change this. The same $T_0$ is obtained on compactly supported tests from any height $H(m,n)=m\,h(n/m)$ with $h$ smooth and positive, using the factor $H^{-s}$.
+\end{theorem}
+\begin{proof}
+Fix an interval and a nonnegative smooth bump $\chi$ of positive integral supported inside it. We first construct primes $P_j\to\infty$ with $A(|P_j-k|)/P_j\to0$ for each fixed integer $k\ne0$. For each $1\le|k|\le j$ choose distinct primes $q_k\nmid k$, and impose $P_j\equiv k\pmod{q_k^{j+1}}$ for all these $k$. The Chinese remainder theorem gives a reduced residue class, and Dirichlet's theorem supplies arbitrarily large primes in it; take $P_j>2j$ increasing. Since $|A(n)|\le\rad(n)\le n$, where $\rad(n)$ is the product of the distinct primes dividing $n$, and $q_k^{j+1}$ divides $P_j-k$, we get $|A(|P_j-k|)|/P_j\le(1+|k|/P_j)q_k^{-j}$. Meanwhile $A(P_j)/P_j=(1-P_j)/P_j\to-1$.
+
+Pair the Fourier series of the periodic distribution with $\chi(x)\ee^{-2\pi iP_jx}$. Rapid decay of $\widehat\chi(k)$ dominates the rescaled coefficients by a constant times $(1+|k|)|\widehat\chi(k)|$, and the zero-frequency coefficient is bounded. By dominated convergence,
+\[
+ P_j^{-1}\langle T_0,\chi(x)\ee^{-2\pi iP_jx}\rangle\longrightarrow-\widehat\chi(0)=-\int\chi(x)\dd x .
+\]
+A measure of finite variation on the support would bound the unscaled pairings uniformly. Instead, the two nonnegative tests $\chi(x)[1\pm\cos(2\pi P_jx)]$, which stay bounded while their frequency grows, give pairings of opposite sign and unbounded size. Adding a measure changes the pairings by a bounded amount. Finally, the height $H$ replaces the test $f$ by $h^{-s}f$ in the half-plane of convergence; this is a holomorphic family of compactly supported smooth tests, and continuation to $s=0$ gives $T_0(f)$.
+\end{proof}
+
+\paragraph{Cutoffs.}
+A version without analytic continuation for the nonconstant modes also holds. Choose weights $b_M(m)$, bounded jointly in $m$ and $M$, with $b_M(m)\to1$ for each $m$ and of finite support for each $M$ (for instance a hard upper bound on $m$). Subtract the exact uniform mode $\sum_m\mu(m)\,m\,b_M(m)$ from the weighted grid as a constant density. Each remaining Fourier coefficient tends to $A(|k|)$ and is bounded by $\sup_{m,M}|b_M(m)|\sum_{m\mid k}m$, so rapid decay of test coefficients gives convergence as distributions. Restoring any finite constant changes only the zero mode and leaves Theorem~\ref{thm:local} intact. A regulator that couples distant ratios or changes the nonzero modes poses a different question.
+
+\section{The two rules continue differently}\label{sec:boundary}
+This section computes the heat transform of the height rule, compares it with the contour rule, and shows that the height rule cannot be continued to real periods at the physical coupling.
+
+Start with $\Rea s>2$ and $t>0$ in \eqref{eq:formal}, weighting the summand by $m^{-s}$. Poisson summation in $n$, with the half-weight subtraction of its zero term made explicit, gives
+\begin{equation}
+ D_s(t)=\frac{1}{2\sqrt{t}\,\zeta(s-1)}-\frac{1}{2\zeta(s)}
+ +\frac1{\sqrt t}\sum_{k\ge1}
+ \Big(\sum_{m\mid k}\mu(m)m^{1-s}\Big)\ee^{-\pi k^2/t}.
+ \label{eq:poisson}
+\end{equation}
+Everything converges absolutely before continuation, and the Gaussian tail converges normally in $s$ on compact sets for $\Rea t>0$. At $s=0$,
+\begin{equation}\label{eq:D}
+ D(t)=1-\frac6{\sqrt t}+\frac1{\sqrt t}\sum_{k\ge1}A(k)\,\ee^{-\pi k^2/t}.
+\end{equation}
+The $1$ comes from the omitted origin, and $-6/\sqrt t$ is half the zero Fourier mode times the whole-line Gaussian integral. Numerically $D(1)\approx-4.9567895691$ and $D(2)\approx-3.0969691357$, far from the contour values $C(1)$, $C(2)$ of Section~\ref{sec:contour}. As $t\downarrow0$, $D(t)=1-6/\sqrt t+O(t^{-1/2}\ee^{-\pi/t})$, whereas $C(t)\to1$.
+
+\begin{theorem}[Incompatible continuations]\label{thm:boundary}
+The imaginary $t$-axis is a natural boundary of the height-rule transform \eqref{eq:D} away from $t=0$. The contour-rule transform \eqref{eq:heatC} continues across every nonzero point of that axis, on a local branch of $\sqrt t$. At the physical coupling, adding the two height-rule reflected terms (for $Q$ and $\widetilde Q$), their direct terms and the spin-zero single sums of $\chi[b]$ cannot cancel the natural boundary that separates their common convergence region from real positive periods.
+\end{theorem}
+\begin{proof}
+Write $\mathcal H(z)=\sum_{k\ge1}A(k)z^{k^2}$. Its coefficients are integers with $1\le|A(k)|\le k$, so its radius of convergence is one. A rational power series satisfies a constant-coefficient recurrence from some index on; arbitrarily long blocks of zero coefficients between nonzero square-index coefficients rule this out. The Pólya--Carlson theorem then makes every point of $|z|=1$ singular \cite{polya,pc}; Fabry's gap theorem gives the same conclusion from the square exponents \cite{fabry}. The map $z=\ee^{-\pi/t}$ is locally biholomorphic at each finite nonzero $t$, and the other terms of \eqref{eq:D} are holomorphic there on a local branch of $\sqrt t$, which proves the first assertion. Equation~\eqref{eq:heatC} proves the second.
+
+At the physical coupling put $A_-=Q^2=-2-i\alpha$ and $A_+=\widetilde Q^2=2-i\alpha$. In the variable $w=1/y$, the two Gaussian series converge in the wedge $\Rea(A_-w)>0$, $\Rea(A_+w)>0$, i.e.\ $\Ima w>2|\Rea w|/\alpha$. The wedge contains $w=i$ and excludes real $w>0$. On each open boundary ray exactly one real part vanishes, because $A_-/A_+$ is not real, so the other series continues across that ray. The direct terms are entire in $y$. Each $\chi[b]$ single sum, after separating its constant, has the form $\sum_m\mu(m)[\ee^{-dy/m^2}-1]$ with fixed complex $d$, and on $|y|\le R$ its terms are bounded by $|d|R\,\ee^{|d|R}/m^2$, so it is entire. The separated constant $\sum_m\mu(m)$ does not converge (its partial sums are unbounded); under the same denominator continuation it is assigned $1/\zeta(0)=-2$, and only its finiteness is used here. So no other term of the spin-zero numerator has a singularity on the boundary rays that could cancel the obstructing one, and a continuation through the vertex of the wedge would also continue across nearby points of a boundary ray.
+\end{proof}
+
+Godet met the same arithmetic coefficients in a different quantity: expanding the logarithm in his norm calculation \cite[Eq.~(5.24)]{godet2} gives $A(k)/k$. The natural boundary here concerns the Gaussian with exponents $k^2$ in the scalar amplitude. A contact term at $x=0$ or a finite uniform density can change constants in either formula, but neither can turn the unbounded pairings of Theorem~\ref{thm:local} into those of a measure. The nontrivial zeros of $\zeta$ also show why informal contour moves in \eqref{eq:original} are dangerous: moving the line to $\Rea s<-1$ meets poles at $s=-\rho$ for nontrivial zeros $\rho$, where the numerator $\zeta(-\rho)$ is nonzero by the functional equation and the zero-free half-plane $\Rea(1+\rho)>1$. No assumption about the location or simplicity of these zeros enters the proofs.
+
+\section{What an exact finite trace would require}\label{sec:trace}
+This section tests a stronger reading than CMNR's: that the amplitude is exactly a trace over a finite-dimensional space, as a finite de Sitter entropy is often taken to suggest \cite{banks,gks}. CMNR allow a dense spectrum, signed contributions and complex energies \cite[Sec.~1]{cmnr}, so the results here do not contradict their proposal; they quantify what a finite completion would have to change.
+
+\subsection{Reciprocal time}
+At zero rotation, a candidate with $D$ states and energies $E_a$ would need both
+$Z(0,y)=\sum_{a=1}^D\ee^{-2\pi iyE_a}$ and $Z(0,y)=Z(0,1/y)$ on real periods.
+
+\begin{theorem}[Reciprocal time]\label{thm:entire}
+If $F(y)$ on $y>0$ agrees with an entire function and $F(y)=F(1/y)$, then $F$ is constant. More generally, let $Z(u,y)$ be continuous and invariant under $\mathrm{PSL}(2,\Z)$ on the upper half-plane. If its restriction to each vertical line with rational $u$ extends to an entire function of $y$, then $Z$ is constant.
+\end{theorem}
+\begin{proof}
+For the first statement the identity theorem gives $F(z)=F(1/z)$ for $z\ne0$. The right side is bounded near infinity because $F$ is regular at $0$, and Liouville's theorem finishes the proof.
+
+For $u=p/q$ in lowest terms with $q>0$, choose integers $a,b$ with $-ap-bq=1$. The matrix $\begin{pmatrix}a&b\\q&-p\end{pmatrix}$ has determinant one and sends $p/q+iy$ to $a/q+i/(q^2y)$. So the two entire restrictions satisfy $F_{p/q}(z)=F_{a/q}(1/(q^2z))$ off zero, and the same boundedness argument makes $F_{p/q}$ constant in $y$. Put $h(u)=Z(u,1)$; density of the rationals and continuity give $Z(u,y)=h(u)$ for all $(u,y)$. Invariance under $\tau\mapsto-1/\tau$ then gives $h(u)=h(-u/(u^2+y^2))$ for every $y>0$, and letting $y\to\infty$ gives $h(u)=h(0)$.
+\end{proof}
+
+Time evolution on a finite-dimensional space is a matrix exponential, entire in its time parameter, and so is a trace with a fixed rotation insertion; neither positivity nor diagonalisability is needed. CMNR identify the amplitude with such a trace for general $\tau$ \cite[footnote~9]{cmnr}, and the amplitude is nonconstant, as its cusp expansion shows \cite{castro,godet,cmnr}. Theorem~\ref{thm:entire} therefore excludes an exact finite trace, even with complex energies or signed weights. On the rectangular torus only the inversion of the real period is needed (the first statement of the theorem); the general statement uses the modular maps between rational cusps. Goheer, Kleban and Susskind's earlier obstruction instead uses the continuous de Sitter isometries \cite{gks}. A wavefunction on moduli space can have modular symmetry without being a time trace.
+
+\subsection{How far a finite unitary spectrum departs from reciprocity}
+The exact theorem does not quantify the error of a finite-state approximation. For this we use the normalised spectral form factor, the squared modulus of the return amplitude, which is unchanged by an overall energy shift. Absorb $2\pi$ into the energies, so that $y$ and $1/y$ are reciprocal times. For a probability measure $P$ on \emph{real} energies define
+\begin{equation}
+ K(y)=\Big|\int \ee^{-iyE}\dd P(E)\Big|^2,\qquad p_E=P(\{E\}).
+\end{equation}
+For an unweighted trace on $D$ states, $p_E=d_E/D$ for a level of multiplicity $d_E$.
+
+\begin{theorem}[Mean discrepancy]\label{thm:defect}
+For every probability measure $P$ on real energies,
+\begin{equation}\label{eq:defect}
+ \lim_{L\to\infty}\frac1L\int_L^{2L}|K(y)-K(1/y)|\dd y
+ =1-\sum_{E:\,p_E>0}p_E^2.
+\end{equation}
+If the energy variance $V$ is finite, the error at finite $L$ is at most
+\begin{equation}\label{eq:error}
+ \frac{V}{2L^2}
+ +\iint_{E\ne E'}\min\!\Big(1,\frac{2}{L|E-E'|}\Big)\dd P(E)\dd P(E').
+\end{equation}
+\end{theorem}
+\begin{proof}
+We have $K(0)=1$, $0\le K\le1$ and $K(1/y)\to1$. Replacing $|K(y)-K(1/y)|$ by $1-K(y)$ in the window average costs at most the window average of $1-K(1/y)$. For finite variance, $1-\cos v\le v^2/2$ gives $1-K(1/y)\le V/y^2$, whose window average is $V/(2L^2)$. The window average of $\ee^{-iy(E-E')}$ equals one on the diagonal and is bounded in modulus by the minimum in \eqref{eq:error} elsewhere. Dominated convergence leaves the product-measure mass of the diagonal, $\sum p_E^2$. This is Wiener's mean-square identity \cite{wiener} applied at reciprocal times.
+\end{proof}
+For a nondegenerate $D$-state spectrum the limit is $1-1/D$, so under that hypothesis the discrepancy determines $D$. Two equally weighted levels give $1/2$ whatever their spacing; one occupied level gives zero, so a large space with a single energy cannot be told from one state. For any reciprocal function $B(y)=B(1/y)$ the triangle inequality gives $\sup_{y>0}|K(y)-B(y)|\ge(1-\sum p_E^2)/2$. The bound \eqref{eq:error} shows why closely spaced levels need long periods to resolve. The theorem concerns positive spectral measures on real energies; it does not test a signed, complex-energy expansion such as CMNR's, nor an ensemble average.
+
+\subsection{A check from the cusp coefficient}
+This subsection gives a second finite-trace test that uses one published coefficient and survives changes to exact modular symmetry. Multiply the amplitude by $|\eta(\tau)|^2$ to remove the boundary-graviton factor and average over $0\le u\le1$. The result is the numerator of \eqref{eq:Psi} divided by $\sqrt y$, averaged over angle. In the Maloney--Witten--Keller (MWK) Poincaré-sum prescription \cite{mw,km}, after subtracting the finite direct-seed exponentials, it has the large-$y$ expansion $w_0+w_1/y+O(y^{-2})$ (Godet's Eq.~(3.69) displays the undivided series $\sum_mw_my^{1/2-m}$ \cite{godet}). Godet's Eq.~(3.70) \cite{godet}, evaluated at CMNR's $c=13+3i\ell/(2G)$, gives
+\begin{equation}\label{eq:w}
+ w_0=-6,\qquad w_1=\frac{2\pi(c-13)}{3\zeta(3)}\,[\zeta(2)-1]\ne0,
+\end{equation}
+with both scalar seeds and the spinning seed combined.
+
+\begin{remark}[The printed Maloney--Witten coefficient]\label{rem:mw}
+For the anti-de Sitter seed $c=24k$, \eqref{eq:w} gives $w_1=(\pi^3-6\pi)(24k-13)/(9\zeta(3))$, whereas Maloney and Witten print $(\pi^3-6\pi)(11+24k)/(9\zeta(3))$ \cite[Eq.~(3.13)]{mw}, repeated by Castro and Maloney \cite[Eq.~(3.8)]{castro}. The difference is not a convention. After the factor $|\eta|^{-2}$ is extracted, the vacuum seed is $\sqrt y\,|q|^{-2k+1/12}|1-q|^2$; expanding $|1-q|^2=1-q-\bar q+q\bar q$ gives the four Poincaré series of \cite[Eq.~(3.7)]{mw} with $\kappa$ values $2k-\tfrac1{12}$, $2k-2-\tfrac1{12}$ and, for the two spinning terms, $2k-1-\tfrac1{12}$, whereas Eq.~(3.7) of \cite{mw} prints $2k+2-\tfrac1{12}$ and $2k+1-\tfrac1{12}$. Inserting the required values into their Eqs.~(3.45)--(3.46) gives $\tfrac{2\pi^3}{3\zeta(3)}(4k-\tfrac{13}{6})-\tfrac{8\pi}{\zeta(3)}(2k-\tfrac{13}{12})=(\pi^3-6\pi)(24k-13)/(9\zeta(3))$, while the printed values reproduce $24k+11$. The corrected value agrees with Godet's Eq.~(3.70), whose terms correspond to the same three $\kappa$ values (Godet's printed factors are $((c-1)/6)^m$, $((c-25)/6)^m$ and $T_m((c-13)/12)$). The same slip accounts for the printed $y^{-2}$ coefficient of \cite[Eq.~(3.13)]{mw}: the printed shifts reproduce it exactly, and the required shifts give Godet's $w_2$. The correct coefficients are thus already in \cite{godet}; what is noted here is the source of the printed discrepancy. The constant $w_0=-6$ and the conclusions of \cite{mw} are unaffected, since for integer $k$ the coefficient is nonzero either way.
+\end{remark}
+
+Suppose the dressed, angle-averaged amplitude were a finite sum $\sum_ac_a\exp(\lambda_ay+2\pi iJ_au)$ with integer spins and arbitrary complex $\lambda_a$. The product formula for $|\eta|^2$ has the factor $\ee^{-\pi y/6}$ and an absolutely convergent double series, each term of which shifts the real damping exponent by $-2\pi k$ for an integer $k\ge0$ and changes the spin by a fixed amount, so only finitely many terms survive the angular average at each exponent. The surviving exponents therefore lie in a finite union of descending arithmetic progressions, and subtracting the direct seeds and the constant adds only finitely many more. At the largest remaining exponent with nonnegative real part, a finite sum of distinct phases cannot tend to zero unless all its coefficients vanish, by its long-time mean square; there are finitely many such exponents, and after their removal the rest decays exponentially, by absolute convergence at any fixed $y>0$. Such a function cannot behave like $w_1/y$ with $w_1\neq0$. So any change to the completion that preserves this coefficient, even one that breaks exact modular symmetry, keeps a finite-trace obstruction, and adding a correction $o(1/y)$ to the reduced angular average cannot remove it.
+
+\section{Scope and consequences}\label{sec:consequences}
+This section collects what each result assumes and what it implies for CMNR's reading of the spectrum.
+
+\paragraph{The repeated-label question.}
+Once a summation rule is specified, the question has a definite answer. The contour rule from which CMNR derived the expansion gives no discrete levels in the repeated-label sector: the labels carry a continuous signed weight $W(x)\dd x$, which at the physical coupling is the unique weight in $\mathcal M$ reproducing the convergent $\widetilde Q$ half of the sector over positive real periods. The height rule gives $-2$ at integer levels, poles at non-integer levels with squarefree denominator, zero at levels whose reduced denominator has a square factor, a non-measure after smearing, and a natural boundary that blocks continuation to real periods at the physical coupling. Neither rule supplies a finite integer weight at every rational level.
+
+\paragraph{The claim of invisible negativity.}
+Under the contour rule, smooth nonnegative windows in real energy see net negative weight from the $\widetilde Q$ half together with the other spin-zero primary levels, at explicit energies and at arbitrarily high ones; the $Q$ half adds weight of the same sign if it keeps the contour density under continuation (Corollary~\ref{cor:window}). So, for the undressed primary spectral weight, the negative contributions are not invisible to every smooth energy window. Remark~\ref{rem:resolution} estimates the resolution required. Under the height rule there is no measure to which the claim could apply.
+
+\paragraph{Limits.}
+The sign statements concern the spin-zero part of the numerator of \eqref{eq:Psi}, before the boundary-graviton factor $|\eta|^{-2}$ is restored. That factor dresses each primary with positive descendant multiplicities but also mixes spin sectors, so a spin-zero window of the full trace also receives descendants of spinning primaries, including the Maass cusp-form contributions that CMNR describe as continuous \cite[Sec.~4.2]{cmnr}. The results therefore give no verdict on the sign of a fully dressed spin-zero trace. The weight of the $Q$ branch is fixed by continuation in the coupling, not by a convergent real-time integral. A smooth window in energy is a statement about the spectral weight; whether a static-patch observer can realise it is not addressed. Other summation rules, such as Riesz or Cesàro means, regulators coupling distant ratios, or a nonperturbative completion, would have to be specified and tested on the same probes.
+
+\paragraph{Finite completions.}
+A finite microscopic theory could reproduce the area entropy while changing the long-time behaviour of the exact trace. To reproduce the completed torus amplitude as well, it would have to explain why a trace over its states has reciprocal-time symmetry, and Theorem~\ref{thm:defect} quantifies that condition for an ordinary Hamiltonian. Constructions with an observer worldline and shell-overlap counts of the area law use different observables \cite{observer,defects} and need their own comparison with the torus amplitude. The dimension of a static-patch Hilbert space, in three or four dimensions, remains open.
+
+\paragraph{AI-use statement.}
+This manuscript was developed with AI assistance (language models were used for calculation, drafting, checking and adversarial review). The proofs were checked by AI-assisted internal review, and the numerical claims by the computations listed in Appendix~\ref{sec:verify}; the work has not been refereed. No observational data or fitted parameters enter the results.
+
+\appendix
+\input{oscillation}
+
+\section{Verification}\label{sec:verify}
+This appendix lists what the accompanying script \texttt{verify.py} checks. The uniform bound $W<-0.44$ on $[0.29,0.68]$ in Theorem~\ref{thm:W} is computer-assisted and rests on the interval certificate below; the other proofs are analytic and do not depend on the script. Certified statements use exact rational or interval arithmetic: the five-term bound $W(1/2)<-0.5302$; the interval certificate $W<-0.441$ on $[0.29,0.68]$ (truncation at $n\le400$, 390 subintervals, 30-digit interval arithmetic); the enclosures of $C(1)$ and $C(2)$ and the increase $0.10224<C(2)-C(1)<0.10273$; the Maloney--Witten coefficient identities of Remark~\ref{rem:mw} ($y^{-1}$ and $y^{-2}$) as exact polynomial identities in $k$; and the atom positions $c(\alpha)/m$ for $\alpha\in\{10,100,1000\}$. Floating-point diagnostics, each with a stated tolerance, cover: the vertical contour integral at two mesh sizes against \eqref{eq:heatC}; the representation of Theorem~\ref{thm:physical}(i) at $\alpha=2$ and $T=2\pi$, comparing \eqref{eq:heatC} with numerical quadrature of the vertical integral \eqref{eq:original} at complex $t$ and with numerical quadrature on $[0,9]$ of a 199-term Taylor representation of $W$ against the real-time exponential (neither quadrature is certified); the Fourier coefficients $A(k)$ by direct grid sums; the fibre formula \eqref{eq:fibre} at $s=4$; the Poisson formula \eqref{eq:poisson} at $s=4$; the totient-sieve value $W(1/2)\approx-2.6075$; and the two-level discrepancy of Theorem~\ref{thm:defect}. Every check exits with an error, rather than an assertion, if it fails. The general arguments (Chinese remainder construction, natural boundary, uniqueness and tail oscillations) are not numerical and rest on the proofs.
+
+\begin{thebibliography}{20}\small
+\bibitem{banks} Banks, T. (2000). \emph{Cosmological breaking of supersymmetry?} arXiv:hep-th/0007146. \url{https://arxiv.org/abs/hep-th/0007146}
+\bibitem{bcm} Benjamin, N., Collier, S., \& Maloney, A. (2020). Pure gravity and conical defects. \emph{Journal of High Energy Physics, 2020}(9), 34. \url{https://doi.org/10.1007/JHEP09(2020)034}
+\bibitem{observer} Blommaert, A., Tietto, D., \& Verlinde, H. (2026). \emph{An observer's quantization of 3d de Sitter}. arXiv:2606.26241. \url{https://arxiv.org/abs/2606.26241}
+\bibitem{pc} Carlson, F. (1921). Über Potenzreihen mit ganzzahligen Koeffizienten. \emph{Mathematische Zeitschrift, 9}, 1--13. \url{https://doi.org/10.1007/BF01378331}
+\bibitem{polya} Pólya, G. (1916). Über Potenzreihen mit ganzzahligen Koeffizienten. \emph{Mathematische Annalen, 77}, 497--513. \url{https://doi.org/10.1007/BF01456965}
+\bibitem{castro} Castro, A., \& Maloney, A. (2012). The wave function of quantum de Sitter. \emph{Journal of High Energy Physics, 2012}(11), 96. \url{https://doi.org/10.1007/JHEP11(2012)096}
+\bibitem{cmnr} Chakravarty, J., Maloney, A., Namjou, K., \& Ross, S.~F. (2025). The spectrum of pure dS$_3$ gravity in the static patch. \emph{Journal of High Energy Physics, 2025}(10), 21. \url{https://doi.org/10.1007/JHEP10(2025)021}; arXiv:2505.06420.
+\bibitem{defects} de Boer, J., Liska, D., \& Salehi Vaziri, K. (2026). Microstate counting from defects in de Sitter. \emph{Journal of High Energy Physics, 2026}(7), 208. \url{https://doi.org/10.1007/JHEP07(2026)208}
+\bibitem{fabry} Fabry, E. (1896). Sur les points singuliers d'une fonction donnée par son développement en série et l'impossibilité du prolongement analytique dans des cas très généraux. \emph{Annales scientifiques de l'École normale supérieure, 13}, 367--399. \url{https://doi.org/10.24033/asens.431}
+\bibitem{gh} Gibbons, G.~W., \& Hawking, S.~W. (1977). Cosmological event horizons, thermodynamics, and particle creation. \emph{Physical Review D, 15}(10), 2738--2751. \url{https://doi.org/10.1103/PhysRevD.15.2738}
+\bibitem{godet} Godet, V. (2024). \emph{Quantum cosmology as automorphic dynamics} (v2). arXiv:2405.09833. \url{https://arxiv.org/abs/2405.09833}
+\bibitem{godet2} Godet, V. (2025). \emph{Möbius randomness in the Hartle--Hawking state} (v2). arXiv:2505.03068. \url{https://arxiv.org/abs/2505.03068}
+\bibitem{gks} Goheer, N., Kleban, M., \& Susskind, L. (2003). The trouble with de Sitter space. \emph{Journal of High Energy Physics, 2003}(07), 056. \url{https://doi.org/10.1088/1126-6708/2003/07/056}
+\bibitem{km} Keller, C.~A., \& Maloney, A. (2015). Poincaré series, 3D gravity and CFT spectroscopy. \emph{Journal of High Energy Physics, 2015}(2), 80. \url{https://doi.org/10.1007/JHEP02(2015)080}
+\bibitem{mw} Maloney, A., \& Witten, E. (2010). Quantum gravity partition functions in three dimensions. \emph{Journal of High Energy Physics, 2010}(2), 29. \url{https://doi.org/10.1007/JHEP02(2010)029}; arXiv:0712.0155.
+\bibitem{oeis} OEIS Foundation Inc. \emph{Sequence A023900}. The On-Line Encyclopedia of Integer Sequences. \url{https://oeis.org/A023900}
+\bibitem{tao} Tao, T. (2010). A remark on partial sums involving the Möbius function. \emph{Bulletin of the Australian Mathematical Society, 81}(2), 343--349. \url{https://doi.org/10.1017/S0004972709000884}
+\bibitem{titch} Titchmarsh, E.~C. (1986). \emph{The theory of the Riemann zeta-function} (2nd ed., revised by D.~R. Heath-Brown). Clarendon Press.
+\bibitem{wiener} Wiener, N. (1930). Generalized harmonic analysis. \emph{Acta Mathematica, 55}, 117--258. \url{https://doi.org/10.1007/BF02546511}
+\end{thebibliography}
+\end{document}

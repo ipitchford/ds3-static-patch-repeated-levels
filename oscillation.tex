@@ -1,0 +1,62 @@
+\section{Sign changes at large ratios}\label{sec:osc}
+This appendix shows that the negative weight of the contour density $W$ of \eqref{eq:W} is not confined to a bounded interval, so no modification on a bounded set of levels can make $W$ nonnegative. The result concerns $W$ itself; the completed density $g=W-12$ tends to $-12$ and is nonpositive everywhere (Section~\ref{sec:contour}).
+
+\begin{proposition}[Tail oscillations]\label{prop:tail}
+As the ratio $x$ tends to infinity, $W(x)\to0$, while
+\begin{equation}
+ \limsup_{x\to\infty}xW(x)=+\infty,\qquad
+ \liminf_{x\to\infty}xW(x)=-\infty.\label{eq:Wosc}
+\end{equation}
+In particular, every half-line contains open intervals of both signs.
+\end{proposition}
+
+\begin{proof}
+Put $a_n=\varphi(n)/n$. The divisor identity $a_n=\sum_{d\mid n}\mu(d)/d$ gives
+$\sum_{n\le u}a_n=u/\zeta(2)+O(\log(2u))$ for $u\ge1$.
+With $\Theta(v)=1-\cos(2\pi/v)$, the Riemann sums
+$x^{-1}\sum_n a_n \Theta(n/x)$ converge to $\zeta(2)^{-1}\int_0^\infty \Theta(v)\,dv$.
+Indeed, on $[\delta,R]$ this follows from the summatory formula, while the two omitted parts are $O(\delta+1/R)$, using $0\le a_n\le1$.
+The substitution $u=2\pi/v$ and integration by parts give
+$\int_0^\infty \Theta(v)\,dv=2\pi\int_0^\infty\sin(u)\,du/u=\pi^2$.
+Thus $W(x)\to 12-2\pi^2/\zeta(2)=0$.
+
+To detect oscillations that survive this limit, set $f(x)=xW(x)$ and, for a locally integrable function $\phi$ of at most polynomial growth,
+$M_s(\phi)=s\int_0^\infty e^{-sx}\phi(x)\,dx$ for real $s>0$ (the Abel mean).
+First we show $M_s(f)\to0$. With $X=2\pi/s$, integration of the defining cosine series gives
+\[
+ M_s(f)=\frac{12}{s}-2 S(X),\qquad
+ S(X)=\sum_{n\ge1}\frac{a_n}{1+(n/X)^2}.
+\]
+Use the divisor identity again and sum over the multiples of $d$ by the partial fraction formula $\sum_{k\ge1}(1+(k/u)^2)^{-1}=(\pi u\coth(\pi u)-1)/2$.
+The double sum converges absolutely at each $X>0$. It gives
+\[
+ S(X)=\frac{\pi X}{2\zeta(2)}
+ +\sum_{d\ge1}\frac{\mu(d)}d\,\kappa(\pi X/d),
+ \qquad \kappa(v)=\frac{v}{e^{2v}-1}-\frac12.
+\]
+The prime number theorem gives $\sum_{d\ge1}\mu(d)/d=0$ \cite[Eq.~(1.1)]{tao}.
+For fixed $d$, $\kappa(\pi X/d)\to-1/2$. As a function of $d$, these weights are monotone with total variation at most $1/2$. Summation by parts therefore bounds every weighted tail uniformly in $X$ by a constant times the supremum of the corresponding unweighted tail partial sums. The displayed remainder tends to zero, and $M_s(f)\to0$ follows.
+
+At a nonzero frequency the Abel coefficient can be read from the Laplace transform
+\[
+ L(z)=\frac{12}{z^2}
+  +2\sum_{n\ge1}a_n
+    \left(\frac{z}{z^2+(2\pi/n)^2}-\frac1z\right),
+    \qquad \Re z>0.
+\]
+Termwise integration follows from $|1-\cos(2\pi x/n)|\le 2\pi^2 x^2/n^2$.
+Near each $iv$ with $v\ne0$, the tail of the series converges normally since its terms are $O_v(n^{-2})$. A pole can only occur at $v=\pm2\pi/n$, where its residue is $a_n$. Hence
+$\lim_{s\downarrow0} M_s(f e^{-ivx})$ equals $a_n$ at those frequencies and vanishes at every other nonzero frequency.
+
+Fix an integer $b\ge0$, put $L_0=3^b$, and use the nonnegative Fej\'er polynomial
+$K_M(u)=\sum_{|k|<M}(1-|k|/M)e^{iku}$.
+For $M>L_0$, the preceding Abel coefficients give
+\[
+ \lim_{s\downarrow0} M_s\!\left(f(x)K_M(2\pi x/L_0-\theta)\right)
+ =2\sum_{n\mid L_0}a_n\left(1-\frac{L_0}{nM}\right)
+       \cos(L_0\theta/n).
+\]
+The weight alone has Abel mean one. Its nonnegativity places the displayed limit between the eventual lower and upper limits of $f$, since every fixed compact initial interval has vanishing Abel weight as $s\downarrow0$. Each integer $L_0/n$ in the sum is odd. Setting $\theta=0$ and $\theta=\pi$ and then letting $M\to\infty$ therefore gives opposite bounds of magnitude
+$2\sum_{n\mid3^b}a_n=2(1+2b/3)$.
+Letting $b\to\infty$ proves \eqref{eq:Wosc}. Continuity of $W$ gives the assertion about intervals.
+\end{proof}

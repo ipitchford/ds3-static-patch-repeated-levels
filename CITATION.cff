@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata."
+type: software
+title: "How should the repeated levels of the de Sitter static-patch spectrum be counted?"
+abstract: "Unrefereed research candidate. Contour weights, height regulators and reciprocal time in three-dimensional de Sitter gravity. A de Sitter universe gives every observer a horizon with an entropy, and a long-standing idea is that this entropy counts the quantum states of the region the observer can see (the static patch). For pure gravity in three dimensions, Chakravarty, Maloney, Namjou and Ross (JHEP 2025) proposed that the torus wavefunction is a trace over such states and read off a spectrum with integer degeneracies, in which negative contributions are argued to cancel in any smooth observable. In one part of that spectrum infinitely many labels (n, m) share each level x = n/m, the sum over them diverges, and how to sum them was left open. This paper answers the question for two natural rules. Evaluating the contour integral from which the spectrum was derived gives no discrete levels in this sector, only a continuous signed weight W(x) dx, with W < -0.44 certified on [0.29, 0.68] and negative stretches at arbitrarily large x. At the physical coupling one half of the sector is an absolutely convergent superposition over real periods with W as its unique weight in a natural class of measures, so smooth nonnegative windows in real energy see net negative weight. Regulating the labels by heights instead gives -2 at every integer level, a pole at every non-integer level with squarefree denominator and zero at the rest, a smeared distribution that is not a signed measure on any interval, and a natural boundary that blocks continuation to real periods. Separately, reciprocal-time symmetry rules out an exact finite-dimensional trace of the nonconstant amplitude, and for finite unitary models the long-time mean violation of reciprocity equals 1 - sum of squared level probabilities. Two cusp coefficients printed by Maloney and Witten (2010) are traced to a sign slip in their descendant shifts; the correct values were already given by Godet (2024). Scope: the sign results concern the spin-zero part of the numerator of the wavefunction (the primary spectrum) before boundary gravitons are restored; the other half of the repeated-label sector is weighted only by continuation in the coupling; the time-resolution estimate (about 20 times the entropy) is heuristic; other summation rules are not excluded; nothing here fixes the dimension of a static-patch Hilbert space or concerns four dimensions; the authors of the proposal do not claim a finite-dimensional space."
+authors:
+  - name: "Anonymous"
+version: "0.1.0-candidate"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24767291"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24767291"
+    description: "This version"
+  - type: doi
+    value: "10.5281/zenodo.24767290"
+    description: "All versions (concept DOI)"
+repository-code: "https://github.com/ipitchford/ds3-static-patch-repeated-levels"
+url: "https://evidencepress.org/releases/ds3-static-patch-repeated-levels/"
+license: CC0-1.0
+keywords:
+  - de Sitter gravity
+  - static patch
+  - torus wavefunction
+  - Eisenstein series
+  - Mellin transform
+  - natural boundary
+  - spectral form factor
+preferred-citation:
+  type: article
+  title: "How should the repeated levels of the de Sitter static-patch spectrum be counted?"
+  authors:
+    - name: "Anonymous"
+  year: 2026
+  doi: "10.5281/zenodo.24767291"
+  publisher:
+    name: "Zenodo"
+  notes: "Version 0.1.0-candidate; unrefereed"

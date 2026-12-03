@@ -1,0 +1,125 @@
+{
+ "title": "How should the repeated levels of the de Sitter static-patch spectrum be counted?",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> Contour weights, height regulators and reciprocal time in three-dimensional de Sitter gravity.</p><p><strong>Context.</strong> A de Sitter universe (one with a positive cosmological constant) gives every observer a horizon, and the horizon has an entropy. A long-standing idea is that this entropy counts the quantum states of the region the observer can see, the static patch, but there is no agreed list of those states. For pure gravity in three spacetime dimensions, Chakravarty, Maloney, Namjou and Ross (JHEP 2025) proposed that a known torus wavefunction is exactly such a count over time and read off a spectrum: integer degeneracies, a dense spectrum, and negative contributions argued to cancel in any smooth observable. In one part of the spectrum infinitely many labels (n, m) land on the same level n/m, the sum over them diverges, and they left open how to sum it.</p><p><strong>Results.</strong> (a) Contour rule: following the integral the spectrum came from gives no discrete levels in this sector, only a continuous weight W(x) dx, with W &lt; -0.44 certified on [0.29, 0.68] (W(1/2) &lt; -0.5302) and negative stretches at arbitrarily large x. (b) Physical coupling: half of the sector is an absolutely convergent superposition over real periods with W as its unique weight in a natural class of measures, so smooth nonnegative windows in real energy see net negative weight. (c) Height rule: weighting labels by heights gives -2 at every integer level, a pole at every non-integer level with squarefree denominator and zero at the rest; after smearing it is not a signed measure on any interval, and it has a natural boundary that blocks continuation to real periods. (d) Reciprocal time: no exact finite-dimensional trace reproduces the nonconstant amplitude; for finite unitary models the long-time mean violation of reciprocity equals 1 minus the sum of squared level probabilities (1 - 1/D for D nondegenerate levels). (e) Two cusp coefficients printed by Maloney and Witten (2010) are traced to a sign slip in their descendant shifts (24k-13 in place of the printed 24k+11); the correct values were already given by Godet (2024).</p><p><strong>Method.</strong> A Mellin transform turns the contour integral into a classical Dirichlet series in totients and zeta values, giving W explicitly; uniqueness at physical coupling is a Laplace-transform uniqueness argument; the failure of the height rule uses primes chosen by the Chinese remainder theorem, and its natural boundary follows from the P&oacute;lya-Carlson theorem.</p><p><strong>Scope and assurance.</strong> Scope: the sign results concern the spin-zero part of the numerator of the wavefunction (the primary spectrum) before boundary gravitons are restored; the other half of the repeated-label sector is weighted only by continuation in the coupling; the time-resolution estimate (about 20 times the entropy) is heuristic; other summation rules are not excluded; nothing here fixes the dimension of a static-patch Hilbert space or concerns four dimensions; the authors of the proposal do not claim a finite-dimensional space. Assurance: internal AI-assisted review (a combined five-role Claude review and a Claude re-review with proof audit; a Codex gpt-6-astra adversarial review of the original and an audit of the new and rewritten proofs, recorded as AI-assisted adversarial review), exact rational and interval certificates, floating-point diagnostics with stated tolerances, and a clean replay from a fresh copy under python -O. Not peer reviewed. Author: Anonymous. Text CC0-1.0; code MIT.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-03",
+ "doi": "10.5281/zenodo.24767291",
+ "keywords": [
+  "de Sitter gravity",
+  "three-dimensional gravity",
+  "static patch",
+  "torus wavefunction",
+  "Eisenstein series",
+  "Mellin transform",
+  "natural boundary",
+  "spectral form factor",
+  "Maloney-Witten"
+ ],
+ "notes": "Code (*.py and the CI workflow) is MIT; prose, manuscript, figure, bibliography, results and records are CC0-1.0.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/ds3-static-patch-repeated-levels/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/ds3-static-patch-repeated-levels/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1007/JHEP09(2020)034",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF01378331",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF01456965",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP11(2012)096",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP10(2025)021",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP07(2026)208",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.24033/asens.431",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevD.15.2738",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1088/1126-6708/2003/07/056",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP02(2015)080",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/JHEP02(2010)029",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1017/S0004972709000884",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1007/BF02546511",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/hep-th/0007146",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/2606.26241",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/2405.09833",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://arxiv.org/abs/2505.03068",
+   "relation": "references",
+   "scheme": "url"
+  }
+ ]
+}
